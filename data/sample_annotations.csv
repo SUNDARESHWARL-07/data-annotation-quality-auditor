@@ -1,0 +1,501 @@
+id,text,annotator_1,annotator_2,annotator_3
+1,Defective item,Negative,Negative,Neutral
+2,Disappointed,Negative,Negative,Neutral
+3,Works as expected,Neutral,Neutral,Neutral
+4,Standard item,Neutral,Neutral,Positive
+5,Okay experience,Neutral,Neutral,Neutral
+6,Worst purchase,Negative,Negative,Positive
+7,Average purchase,Neutral,Neutral,Neutral
+8,Highly recommended,Positive,Positive,Positive
+9,Waste of money,Negative,Negative,Negative
+10,Waste of money,Negative,Negative,Negative
+11,Neither good nor bad,Neutral,Neutral,Neutral
+12,Nothing special,Neutral,Neutral,Neutral
+13,Good value for money,Positive,Positive,Positive
+14,Works as expected,Neutral,Neutral,Neutral
+15,Amazing purchase,Positive,Positive,Positive
+16,Best product ever,Positive,Positive,Positive
+17,Terrible service,Negative,Negative,Negative
+18,Neither good nor bad,Neutral,Neutral,Neutral
+19,Acceptable,Neutral,Neutral,Neutral
+20,Very bad quality,Negative,Negative,Negative
+21,Excellent quality,Positive,Positive,Positive
+22,Poor packaging,Negative,Negative,Negative
+23,Good value for money,Positive,Positive,Positive
+24,Defective item,Negative,Negative,Neutral
+25,Standard item,Neutral,Neutral,Neutral
+26,Highly recommended,Positive,Positive,Neutral
+27,Average purchase,Neutral,Neutral,Neutral
+28,Excellent quality,Positive,Positive,Negative
+29,Worst purchase,Negative,Negative,Negative
+30,Disappointed,Negative,Negative,Negative
+31,Very useful,Positive,Positive,Negative
+32,Best product ever,Positive,Positive,Positive
+33,Fantastic service,Positive,Positive,Positive
+34,Neither good nor bad,Neutral,Neutral,Neutral
+35,Returned immediately,Negative,Negative,Negative
+36,Not worth it,Negative,Negative,Negative
+37,Fine overall,Neutral,Neutral,Neutral
+38,Decent quality,Neutral,Neutral,Positive
+39,Average product,Neutral,Neutral,Neutral
+40,Best product ever,Positive,Positive,Positive
+41,Neither good nor bad,Neutral,Neutral,Neutral
+42,Disappointed,Negative,Negative,Negative
+43,Okay experience,Neutral,Neutral,Neutral
+44,Acceptable,Neutral,Neutral,Neutral
+45,Acceptable,Neutral,Neutral,Neutral
+46,Very useful,Positive,Positive,Positive
+47,Fantastic service,Positive,Positive,Negative
+48,Terrible service,Negative,Negative,Negative
+49,Disappointed,Negative,Negative,Neutral
+50,Waste of money,Negative,Negative,Negative
+51,Defective item,Negative,Negative,Negative
+52,Average purchase,Neutral,Neutral,Neutral
+53,Neither good nor bad,Neutral,Neutral,Neutral
+54,Average product,Neutral,Neutral,Neutral
+55,Worth every penny,Positive,Positive,Neutral
+56,Worst purchase,Negative,Negative,Negative
+57,Works as expected,Neutral,Neutral,Neutral
+58,Terrible service,Negative,Negative,Negative
+59,Neither good nor bad,Neutral,Neutral,Neutral
+60,Highly recommended,Positive,Positive,Positive
+61,Waste of money,Negative,Negative,Negative
+62,Standard item,Neutral,Neutral,Neutral
+63,Disappointed,Negative,Negative,Negative
+64,Very useful,Positive,Positive,Positive
+65,Very useful,Positive,Positive,Positive
+66,Neither good nor bad,Neutral,Neutral,Neutral
+67,Waste of money,Negative,Negative,Negative
+68,Acceptable,Neutral,Neutral,Neutral
+69,Best product ever,Positive,Positive,Positive
+70,Would not recommend,Negative,Negative,Negative
+71,Decent quality,Neutral,Neutral,Negative
+72,Okay experience,Neutral,Neutral,Neutral
+73,Okay experience,Neutral,Neutral,Neutral
+74,Fantastic service,Positive,Positive,Positive
+75,Decent quality,Neutral,Neutral,Neutral
+76,Amazing purchase,Positive,Positive,Positive
+77,Standard item,Neutral,Neutral,Neutral
+78,Good value for money,Positive,Positive,Positive
+79,Defective item,Negative,Negative,Negative
+80,Great product,Positive,Positive,Positive
+81,Worst purchase,Negative,Negative,Negative
+82,Loved it,Positive,Positive,Negative
+83,Not worth it,Negative,Negative,Negative
+84,Worth every penny,Positive,Positive,Negative
+85,Poor packaging,Negative,Negative,Negative
+86,Loved it,Positive,Positive,Positive
+87,Returned immediately,Negative,Negative,Negative
+88,Highly recommended,Positive,Positive,Positive
+89,Poor packaging,Negative,Negative,Negative
+90,Not worth it,Negative,Negative,Negative
+91,Decent quality,Neutral,Neutral,Neutral
+92,Okay experience,Neutral,Neutral,Neutral
+93,Waste of money,Negative,Negative,Negative
+94,Good value for money,Positive,Positive,Positive
+95,Great product,Positive,Positive,Positive
+96,Average purchase,Neutral,Neutral,Neutral
+97,Good value for money,Positive,Positive,Positive
+98,Neither good nor bad,Neutral,Neutral,Neutral
+99,Loved it,Positive,Positive,Positive
+100,Standard item,Neutral,Neutral,Neutral
+101,Very useful,Positive,Positive,Positive
+102,Waste of money,Negative,Negative,Negative
+103,Worth every penny,Positive,Positive,Neutral
+104,Worth every penny,Positive,Positive,Positive
+105,Very bad quality,Negative,Negative,Negative
+106,Highly recommended,Positive,Positive,Positive
+107,Decent quality,Neutral,Neutral,Neutral
+108,Acceptable,Neutral,Neutral,Neutral
+109,Works as expected,Neutral,Neutral,Neutral
+110,Decent quality,Neutral,Neutral,Neutral
+111,Highly recommended,Positive,Positive,Positive
+112,Nothing special,Neutral,Neutral,Neutral
+113,Terrible service,Negative,Negative,Negative
+114,Excellent quality,Positive,Positive,Positive
+115,Acceptable,Neutral,Neutral,Neutral
+116,Neither good nor bad,Neutral,Neutral,Neutral
+117,Average product,Neutral,Neutral,Neutral
+118,Would not recommend,Negative,Negative,Negative
+119,Average purchase,Neutral,Neutral,Neutral
+120,Good value for money,Positive,Positive,Neutral
+121,Decent quality,Neutral,Neutral,Neutral
+122,Average product,Neutral,Neutral,Positive
+123,Fine overall,Neutral,Neutral,Positive
+124,Fine overall,Neutral,Neutral,Neutral
+125,Standard item,Neutral,Neutral,Neutral
+126,Waste of money,Negative,Negative,Negative
+127,Would not recommend,Negative,Negative,Negative
+128,Amazing purchase,Positive,Positive,Positive
+129,Nothing special,Neutral,Neutral,Neutral
+130,Good value for money,Positive,Positive,Positive
+131,Nothing special,Neutral,Neutral,Neutral
+132,Terrible service,Negative,Negative,Negative
+133,Good value for money,Positive,Positive,Positive
+134,Fantastic service,Positive,Positive,Positive
+135,Highly recommended,Positive,Positive,Positive
+136,Highly recommended,Positive,Positive,Positive
+137,Highly recommended,Positive,Positive,Negative
+138,Very useful,Positive,Positive,Positive
+139,Not worth it,Negative,Negative,Negative
+140,Very useful,Positive,Positive,Positive
+141,Disappointed,Negative,Negative,Negative
+142,Worth every penny,Positive,Positive,Positive
+143,Decent quality,Neutral,Neutral,Neutral
+144,Terrible service,Negative,Negative,Negative
+145,Worth every penny,Positive,Positive,Positive
+146,Worst purchase,Negative,Negative,Negative
+147,Fantastic service,Positive,Positive,Positive
+148,Works as expected,Neutral,Neutral,Neutral
+149,Very useful,Positive,Positive,Positive
+150,Acceptable,Neutral,Neutral,Neutral
+151,Decent quality,Neutral,Neutral,Neutral
+152,Best product ever,Positive,Positive,Positive
+153,Neither good nor bad,Neutral,Neutral,Neutral
+154,Great product,Positive,Positive,Positive
+155,Best product ever,Positive,Positive,Positive
+156,Fantastic service,Positive,Positive,Positive
+157,Waste of money,Negative,Negative,Negative
+158,Amazing purchase,Positive,Positive,Positive
+159,Loved it,Positive,Positive,Positive
+160,Neither good nor bad,Neutral,Neutral,Neutral
+161,Worth every penny,Positive,Positive,Positive
+162,Terrible service,Negative,Negative,Negative
+163,Disappointed,Negative,Negative,Negative
+164,Waste of money,Negative,Negative,Negative
+165,Standard item,Neutral,Neutral,Neutral
+166,Decent quality,Neutral,Neutral,Negative
+167,Good value for money,Positive,Positive,Positive
+168,Average product,Neutral,Neutral,Neutral
+169,Waste of money,Negative,Negative,Negative
+170,Excellent quality,Positive,Positive,Positive
+171,Fine overall,Neutral,Neutral,Neutral
+172,Loved it,Positive,Positive,Positive
+173,Good value for money,Positive,Positive,Negative
+174,Excellent quality,Positive,Positive,Positive
+175,Neither good nor bad,Neutral,Neutral,Neutral
+176,Highly recommended,Positive,Positive,Positive
+177,Decent quality,Neutral,Neutral,Neutral
+178,Very bad quality,Negative,Negative,Negative
+179,Very bad quality,Negative,Negative,Negative
+180,Disappointed,Negative,Negative,Negative
+181,Decent quality,Neutral,Neutral,Neutral
+182,Amazing purchase,Positive,Positive,Neutral
+183,Nothing special,Neutral,Neutral,Neutral
+184,Terrible service,Negative,Negative,Negative
+185,Average purchase,Neutral,Neutral,Neutral
+186,Amazing purchase,Positive,Positive,Positive
+187,Very bad quality,Negative,Negative,Negative
+188,Very bad quality,Negative,Negative,Negative
+189,Poor packaging,Negative,Negative,Negative
+190,Returned immediately,Negative,Negative,Neutral
+191,Okay experience,Neutral,Neutral,Neutral
+192,Standard item,Neutral,Neutral,Neutral
+193,Decent quality,Neutral,Neutral,Neutral
+194,Nothing special,Neutral,Neutral,Neutral
+195,Neither good nor bad,Neutral,Neutral,Neutral
+196,Worth every penny,Positive,Positive,Positive
+197,Very useful,Positive,Positive,Positive
+198,Nothing special,Neutral,Neutral,Neutral
+199,Worst purchase,Negative,Negative,Negative
+200,Very useful,Positive,Positive,Positive
+201,Great product,Positive,Positive,Positive
+202,Very useful,Positive,Positive,Positive
+203,Would not recommend,Negative,Negative,Negative
+204,Very useful,Positive,Positive,Positive
+205,Would not recommend,Negative,Negative,Negative
+206,Not worth it,Negative,Negative,Negative
+207,Excellent quality,Positive,Positive,Positive
+208,Worth every penny,Positive,Positive,Neutral
+209,Waste of money,Negative,Negative,Negative
+210,Excellent quality,Positive,Positive,Positive
+211,Worst purchase,Negative,Negative,Negative
+212,Excellent quality,Positive,Positive,Positive
+213,Good value for money,Positive,Positive,Neutral
+214,Acceptable,Neutral,Neutral,Neutral
+215,Okay experience,Neutral,Neutral,Neutral
+216,Okay experience,Neutral,Neutral,Neutral
+217,Fantastic service,Positive,Positive,Negative
+218,Acceptable,Neutral,Neutral,Neutral
+219,Loved it,Positive,Positive,Neutral
+220,Okay experience,Neutral,Neutral,Neutral
+221,Fine overall,Neutral,Neutral,Neutral
+222,Amazing purchase,Positive,Positive,Negative
+223,Average product,Neutral,Neutral,Neutral
+224,Good value for money,Positive,Positive,Negative
+225,Worth every penny,Positive,Positive,Positive
+226,Fantastic service,Positive,Positive,Positive
+227,Neither good nor bad,Neutral,Neutral,Neutral
+228,Amazing purchase,Positive,Positive,Neutral
+229,Neither good nor bad,Neutral,Neutral,Negative
+230,Fantastic service,Positive,Positive,Neutral
+231,Decent quality,Neutral,Neutral,Neutral
+232,Worst purchase,Negative,Negative,Negative
+233,Neither good nor bad,Neutral,Neutral,Neutral
+234,Excellent quality,Positive,Positive,Positive
+235,Fine overall,Neutral,Neutral,Neutral
+236,Standard item,Neutral,Neutral,Neutral
+237,Fantastic service,Positive,Positive,Positive
+238,Nothing special,Neutral,Neutral,Positive
+239,Great product,Positive,Positive,Positive
+240,Fantastic service,Positive,Positive,Positive
+241,Poor packaging,Negative,Negative,Negative
+242,Terrible service,Negative,Negative,Negative
+243,Worth every penny,Positive,Positive,Positive
+244,Excellent quality,Positive,Positive,Positive
+245,Great product,Positive,Positive,Positive
+246,Average purchase,Neutral,Neutral,Positive
+247,Terrible service,Negative,Negative,Negative
+248,Waste of money,Negative,Negative,Neutral
+249,Good value for money,Positive,Positive,Positive
+250,Decent quality,Neutral,Neutral,Neutral
+251,Very useful,Positive,Positive,Positive
+252,Good value for money,Positive,Positive,Positive
+253,Average product,Neutral,Neutral,Neutral
+254,Fine overall,Neutral,Neutral,Neutral
+255,Great product,Positive,Positive,Positive
+256,Worst purchase,Negative,Negative,Negative
+257,Worst purchase,Negative,Negative,Negative
+258,Terrible service,Negative,Negative,Negative
+259,Waste of money,Negative,Negative,Negative
+260,Loved it,Positive,Positive,Positive
+261,Acceptable,Neutral,Neutral,Neutral
+262,Terrible service,Negative,Negative,Negative
+263,Okay experience,Neutral,Neutral,Neutral
+264,Would not recommend,Negative,Negative,Negative
+265,Fantastic service,Positive,Positive,Positive
+266,Returned immediately,Negative,Negative,Positive
+267,Poor packaging,Negative,Negative,Negative
+268,Excellent quality,Positive,Positive,Positive
+269,Average product,Neutral,Neutral,Neutral
+270,Would not recommend,Negative,Negative,Negative
+271,Average product,Neutral,Neutral,Neutral
+272,Disappointed,Negative,Negative,Negative
+273,Worth every penny,Positive,Positive,Positive
+274,Excellent quality,Positive,Positive,Negative
+275,Not worth it,Negative,Negative,Negative
+276,Worth every penny,Positive,Positive,Positive
+277,Good value for money,Positive,Positive,Positive
+278,Waste of money,Negative,Negative,Negative
+279,Waste of money,Negative,Negative,Negative
+280,Highly recommended,Positive,Positive,Positive
+281,Standard item,Neutral,Neutral,Neutral
+282,Average product,Neutral,Neutral,Negative
+283,Highly recommended,Positive,Positive,Positive
+284,Waste of money,Negative,Negative,Neutral
+285,Fantastic service,Positive,Positive,Positive
+286,Okay experience,Neutral,Neutral,Positive
+287,Works as expected,Neutral,Neutral,Neutral
+288,Average product,Neutral,Neutral,Neutral
+289,Decent quality,Neutral,Neutral,Neutral
+290,Poor packaging,Negative,Negative,Negative
+291,Average product,Neutral,Neutral,Neutral
+292,Excellent quality,Positive,Positive,Positive
+293,Highly recommended,Positive,Positive,Positive
+294,Acceptable,Neutral,Neutral,Neutral
+295,Would not recommend,Negative,Negative,Negative
+296,Worth every penny,Positive,Positive,Positive
+297,Worst purchase,Negative,Negative,Negative
+298,Loved it,Positive,Positive,Positive
+299,Average purchase,Neutral,Neutral,Neutral
+300,Best product ever,Positive,Positive,Positive
+301,Acceptable,Neutral,Neutral,Neutral
+302,Very bad quality,Negative,Negative,Negative
+303,Best product ever,Positive,Positive,Positive
+304,Good value for money,Positive,Positive,Positive
+305,Worst purchase,Negative,Negative,Negative
+306,Waste of money,Negative,Negative,Neutral
+307,Great product,Positive,Positive,Positive
+308,Decent quality,Neutral,Neutral,Neutral
+309,Not worth it,Negative,Negative,Negative
+310,Disappointed,Negative,Negative,Negative
+311,Very useful,Positive,Positive,Positive
+312,Poor packaging,Negative,Negative,Negative
+313,Would not recommend,Negative,Negative,Negative
+314,Would not recommend,Negative,Negative,Positive
+315,Excellent quality,Positive,Positive,Positive
+316,Poor packaging,Negative,Negative,Negative
+317,Decent quality,Neutral,Neutral,Neutral
+318,Very bad quality,Negative,Negative,Negative
+319,Would not recommend,Negative,Negative,Negative
+320,Very useful,Positive,Positive,Positive
+321,Highly recommended,Positive,Positive,Positive
+322,Great product,Positive,Positive,Neutral
+323,Neither good nor bad,Neutral,Neutral,Neutral
+324,Best product ever,Positive,Positive,Positive
+325,Highly recommended,Positive,Positive,Positive
+326,Poor packaging,Negative,Negative,Neutral
+327,Great product,Positive,Positive,Positive
+328,Great product,Positive,Positive,Neutral
+329,Would not recommend,Negative,Negative,Negative
+330,Would not recommend,Negative,Negative,Negative
+331,Acceptable,Neutral,Neutral,Neutral
+332,Amazing purchase,Positive,Positive,Positive
+333,Very useful,Positive,Positive,Positive
+334,Great product,Positive,Positive,Positive
+335,Neither good nor bad,Neutral,Neutral,Neutral
+336,Returned immediately,Negative,Negative,Negative
+337,Works as expected,Neutral,Neutral,Neutral
+338,Works as expected,Neutral,Neutral,Neutral
+339,Highly recommended,Positive,Positive,Negative
+340,Acceptable,Neutral,Neutral,Neutral
+341,Worst purchase,Negative,Negative,Negative
+342,Best product ever,Positive,Positive,Positive
+343,Average purchase,Neutral,Neutral,Neutral
+344,Decent quality,Neutral,Neutral,Neutral
+345,Poor packaging,Negative,Negative,Positive
+346,Average purchase,Neutral,Neutral,Neutral
+347,Excellent quality,Positive,Positive,Positive
+348,Highly recommended,Positive,Positive,Negative
+349,Good value for money,Positive,Positive,Positive
+350,Neither good nor bad,Neutral,Neutral,Neutral
+351,Amazing purchase,Positive,Positive,Positive
+352,Nothing special,Neutral,Neutral,Positive
+353,Great product,Positive,Positive,Positive
+354,Terrible service,Negative,Negative,Negative
+355,Worst purchase,Negative,Negative,Negative
+356,Average product,Neutral,Neutral,Neutral
+357,Great product,Positive,Positive,Positive
+358,Neither good nor bad,Neutral,Neutral,Positive
+359,Fine overall,Neutral,Neutral,Neutral
+360,Excellent quality,Positive,Positive,Positive
+361,Not worth it,Negative,Negative,Negative
+362,Worst purchase,Negative,Negative,Negative
+363,Okay experience,Neutral,Neutral,Neutral
+364,Loved it,Positive,Positive,Neutral
+365,Average product,Neutral,Neutral,Neutral
+366,Very bad quality,Negative,Negative,Negative
+367,Great product,Positive,Positive,Negative
+368,Would not recommend,Negative,Negative,Negative
+369,Highly recommended,Positive,Positive,Positive
+370,Great product,Positive,Positive,Positive
+371,Fantastic service,Positive,Positive,Neutral
+372,Amazing purchase,Positive,Positive,Positive
+373,Loved it,Positive,Positive,Positive
+374,Worst purchase,Negative,Negative,Negative
+375,Terrible service,Negative,Negative,Positive
+376,Fantastic service,Positive,Positive,Positive
+377,Amazing purchase,Positive,Positive,Neutral
+378,Good value for money,Positive,Positive,Positive
+379,Highly recommended,Positive,Positive,Neutral
+380,Okay experience,Neutral,Neutral,Neutral
+381,Standard item,Neutral,Neutral,Neutral
+382,Acceptable,Neutral,Neutral,Neutral
+383,Terrible service,Negative,Negative,Negative
+384,Average purchase,Neutral,Neutral,Neutral
+385,Poor packaging,Negative,Negative,Negative
+386,Nothing special,Neutral,Neutral,Neutral
+387,Nothing special,Neutral,Neutral,Positive
+388,Fine overall,Neutral,Neutral,Neutral
+389,Nothing special,Neutral,Neutral,Neutral
+390,Best product ever,Positive,Positive,Positive
+391,Waste of money,Negative,Negative,Negative
+392,Waste of money,Negative,Negative,Negative
+393,Best product ever,Positive,Positive,Positive
+394,Worth every penny,Positive,Positive,Positive
+395,Very useful,Positive,Positive,Positive
+396,Loved it,Positive,Positive,Positive
+397,Best product ever,Positive,Positive,Positive
+398,Great product,Positive,Positive,Positive
+399,Acceptable,Neutral,Neutral,Neutral
+400,Poor packaging,Negative,Negative,Negative
+401,Returned immediately,Negative,Negative,Negative
+402,Acceptable,Neutral,Neutral,Neutral
+403,Okay experience,Neutral,Neutral,Neutral
+404,Excellent quality,Positive,Positive,Positive
+405,Would not recommend,Negative,Negative,Negative
+406,Standard item,Neutral,Neutral,Neutral
+407,Poor packaging,Negative,Negative,Positive
+408,Nothing special,Neutral,Neutral,Neutral
+409,Highly recommended,Positive,Positive,Positive
+410,Disappointed,Negative,Negative,Negative
+411,Fantastic service,Positive,Positive,Positive
+412,Highly recommended,Positive,Positive,Positive
+413,Nothing special,Neutral,Neutral,Positive
+414,Average product,Neutral,Neutral,Positive
+415,Defective item,Negative,Negative,Negative
+416,Worst purchase,Negative,Negative,Negative
+417,Very useful,Positive,Positive,Positive
+418,Very useful,Positive,Positive,Positive
+419,Okay experience,Neutral,Neutral,Neutral
+420,Great product,Positive,Positive,Positive
+421,Works as expected,Neutral,Neutral,Neutral
+422,Very bad quality,Negative,Negative,Negative
+423,Acceptable,Neutral,Neutral,Neutral
+424,Returned immediately,Negative,Negative,Negative
+425,Worth every penny,Positive,Positive,Positive
+426,Amazing purchase,Positive,Positive,Positive
+427,Great product,Positive,Positive,Positive
+428,Fantastic service,Positive,Positive,Positive
+429,Not worth it,Negative,Negative,Negative
+430,Would not recommend,Negative,Negative,Negative
+431,Loved it,Positive,Positive,Positive
+432,Loved it,Positive,Positive,Negative
+433,Amazing purchase,Positive,Positive,Positive
+434,Not worth it,Negative,Negative,Negative
+435,Very bad quality,Negative,Negative,Negative
+436,Excellent quality,Positive,Positive,Positive
+437,Average purchase,Neutral,Neutral,Neutral
+438,Worth every penny,Positive,Positive,Positive
+439,Amazing purchase,Positive,Positive,Positive
+440,Excellent quality,Positive,Positive,Positive
+441,Highly recommended,Positive,Positive,Positive
+442,Average product,Neutral,Neutral,Negative
+443,Neither good nor bad,Neutral,Neutral,Neutral
+444,Very useful,Positive,Positive,Neutral
+445,Fantastic service,Positive,Positive,Positive
+446,Would not recommend,Negative,Negative,Negative
+447,Fine overall,Neutral,Neutral,Neutral
+448,Standard item,Neutral,Neutral,Positive
+449,Acceptable,Neutral,Neutral,Negative
+450,Best product ever,Positive,Positive,Positive
+451,Worst purchase,Negative,Negative,Negative
+452,Standard item,Neutral,Neutral,Neutral
+453,Defective item,Negative,Negative,Negative
+454,Loved it,Positive,Positive,Positive
+455,Waste of money,Negative,Negative,Negative
+456,Not worth it,Negative,Negative,Negative
+457,Very useful,Positive,Positive,Positive
+458,Nothing special,Neutral,Neutral,Neutral
+459,Neither good nor bad,Neutral,Neutral,Neutral
+460,Average product,Neutral,Neutral,Neutral
+461,Poor packaging,Negative,Negative,Negative
+462,Terrible service,Negative,Negative,Negative
+463,Not worth it,Negative,Negative,Negative
+464,Okay experience,Neutral,Neutral,Neutral
+465,Best product ever,Positive,Positive,Positive
+466,Would not recommend,Negative,Negative,Negative
+467,Waste of money,Negative,Negative,Negative
+468,Good value for money,Positive,Positive,Positive
+469,Would not recommend,Negative,Negative,Negative
+470,Would not recommend,Negative,Negative,Negative
+471,Would not recommend,Negative,Negative,Neutral
+472,Very bad quality,Negative,Negative,Negative
+473,Disappointed,Negative,Negative,Negative
+474,Defective item,Negative,Negative,Negative
+475,Excellent quality,Positive,Positive,Neutral
+476,Neither good nor bad,Neutral,Neutral,Neutral
+477,Worth every penny,Positive,Positive,Negative
+478,Defective item,Negative,Negative,Negative
+479,Average product,Neutral,Neutral,Neutral
+480,Nothing special,Neutral,Neutral,Neutral
+481,Standard item,Neutral,Neutral,Neutral
+482,Not worth it,Negative,Negative,Negative
+483,Standard item,Neutral,Neutral,Neutral
+484,Good value for money,Positive,Positive,Positive
+485,Terrible service,Negative,Negative,Negative
+486,Not worth it,Negative,Negative,Negative
+487,Decent quality,Neutral,Neutral,Neutral
+488,Okay experience,Neutral,Neutral,Neutral
+489,Disappointed,Negative,Negative,Positive
+490,Fine overall,Neutral,Neutral,Neutral
+491,Returned immediately,Negative,Negative,Positive
+492,Fine overall,Neutral,Neutral,Neutral
+493,Amazing purchase,Positive,Positive,Positive
+494,Excellent quality,Positive,Positive,Negative
+495,Best product ever,Positive,Positive,Neutral
+496,Fine overall,Neutral,Neutral,Neutral
+497,Disappointed,Negative,Negative,Negative
+498,Very bad quality,Negative,Negative,Negative
+499,Not worth it,Negative,Negative,Negative
+500,Poor packaging,Negative,Negative,Negative
